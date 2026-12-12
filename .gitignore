@@ -1,0 +1,62 @@
+# ---------- Altium Designer: file tạm / sinh tự động ----------
+# Lịch sử tự lưu và log của Altium
+**/History/
+**/__Previews/
+**/Project Logs for */
+*.SchDocPreview
+*.PcbDocPreview
+*.PrjPcbStructure
+*.LOG
+*.Zip
+
+# Thư mục output/cache khi build
+Project Outputs for */
+Project Outputs/
+Generated/
+*.PcbLib.bak
+*.SchLib.bak
+*.~*
+*.dat
+*.Annotation
+*.PrjPcbVariants
+
+# File người dùng của Altium (cấu hình cá nhân)
+*.DsnWrk
+*.PrjPcbUser
+*.OutJob.bak
+*.DBLib.bak
+
+# ---------- Firmware (ESP32 / Arduino / PlatformIO) ----------
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+.clang_complete
+.gcc-flags.json
+build/
+*.elf
+*.bin
+*.map
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# ---------- Python / tạo sơ đồ ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# ---------- Hệ điều hành / editor ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*~
+.idea/
+
+# ---------- Bí mật ----------
+.env
+secrets.h
