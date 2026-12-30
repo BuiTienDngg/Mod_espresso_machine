@@ -1,0 +1,9 @@
+DRC Rules Export File for PCB: D:\My_WorkSpace\Bung_Dui\Mod_espMachine\Hardware\ESP_PCB\PCB.PcbDoc
+RuleKind=SolderMaskExpansion|RuleName=SolderMaskExpansion|Scope=Board|Minimum=4.00
+RuleKind=Width|RuleName=Heat_1oz|Scope=Board|Minimum=150.00
+RuleKind=Width|RuleName=Pump_1oz|Scope=Board|Minimum=40.00
+RuleKind=Width|RuleName=Width|Scope=Board|Minimum=10.00
+RuleKind=Clearance|RuleName=AC_to_LV|Scope=Board|Minimum=270.00
+RuleKind=Clearance|RuleName=AC_to_AC|Scope=Board|Minimum=120.00
+RuleKind=Clearance|RuleName=Clearance|Scope=Board|Minimum=20.00
+RuleKind=ShortCircuit|RuleName=ShortCircuit|Scope=Board|Allowed=0
